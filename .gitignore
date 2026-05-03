@@ -1,0 +1,8 @@
+.DS_Store
+build/
+result/
+compile_commands.json
+*.dSYM/
+
+external/llama.cpp/
+models/
